@@ -125,20 +125,6 @@ I have professional experience in developing web applications, hospital informat
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rinande15&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Stats"/>
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rinande15&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages"/>
-
-  <img width="98%" src="https://streak-stats.demolab.com?user=rinande15&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
----
-
 ## 📈 Contribution Activity
 
 <div align="center">
