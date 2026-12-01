@@ -104,17 +104,6 @@ I have professional experience in developing web applications, hospital informat
 
 ---
 
-## 💼 Professional Experience
-
-| Role | Organization |
-|---|---|
-| Programmer | Politeknik Pertanian Negeri Payakumbuh |
-| Programmer | Rumah Sakit Universitas Andalas |
-| Freelance GIS | Terra Drone Indonesia |
-| Junior Front-End Developer Intern | PT LSKK |
-
----
-
 ## 🏅 Certification
 
 - **Assistant Web Developer** — Badan Nasional Sertifikasi Profesi (BNSP), 2026
